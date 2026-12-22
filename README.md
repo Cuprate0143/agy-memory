@@ -90,7 +90,7 @@ chmod +x install.sh
 
 ### 3. Scribe 抄写员配置 (`scribe/config.json`)
 
-- **默认模式 (`"provider": "agy-cli"`)**：调用本机 `agy -p --model gemini-4-hydrogen`，无需额外 API Key（会消耗少量 Antigravity Hydrogen 额度）。
+- **默认模式 (`"provider": "agy-cli"`)**：调用本机 `agy -p --model gemini-4-hydrogen-low`，无需额外 API Key（会消耗少量 Antigravity Hydrogen 额度，也可按需改为 `gemini-4-hydrogen-medium` / `high`）。
 - **OpenAI 兼容模式 (`"provider": "openai"`)**：
   1. 将 `scribe/config.json` 中的 `"provider"` 改为 `"openai"`，并填写 `openai_api.base_url` 与 `openai_api.model`。
   2. 复制 `scribe/.env.example` 为 `scribe/.env`，填入 `AGY_MEMORY_SCRIBE_API_KEY=...`（或直接配置为系统环境变量）。

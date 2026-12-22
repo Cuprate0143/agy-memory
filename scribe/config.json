@@ -4,7 +4,7 @@
   "memory_daemon_url": "http://127.0.0.1:18765",
   "agy_cli": {
     "command": "agy",
-    "model": "gemini-4-hydrogen",
+    "model": "gemini-4-hydrogen-low",
     "timeout": 120,
     "extra_args": []
   },

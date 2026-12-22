@@ -347,18 +347,19 @@ def _call_agy_cli(
 ) -> tuple[list[dict[str, Any]], dict[str, Any]]:
     cli_cmd = str(agy_cfg.get("command") or "agy").strip()
     resolved_cmd = shutil.which(cli_cmd) or cli_cmd
-    model = str(agy_cfg.get("model") or "gemini-4-hydrogen").strip()
+    model = str(agy_cfg.get("model") or "gemini-4-hydrogen-low").strip()
     timeout = float(agy_cfg.get("timeout", 120))
     extra_args = [str(a) for a in (agy_cfg.get("extra_args") or []) if str(a).strip()]
 
     full_input = f"{system_prompt}\n\n---\n\n{user_prompt}\n"
     cmd = [
         resolved_cmd,
-        "-p",
-        "请严格按照标准输入中的记忆抄写员指令与对话片段，直接输出合法 JSON，不要调用任何工具或输出额外解释。",
         "--model",
         model,
+        "--disable-slash-commands",
         *extra_args,
+        "-p",
+        full_input,
     ]
 
     env = os.environ.copy()
@@ -373,7 +374,7 @@ def _call_agy_cli(
     with tempfile.TemporaryDirectory(prefix="agy_memory_scribe_") as tmpdir:
         proc = subprocess.run(
             cmd,
-            input=full_input,
+            stdin=subprocess.DEVNULL,
             capture_output=True,
             text=True,
             encoding="utf-8",
