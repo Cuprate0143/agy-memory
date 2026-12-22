@@ -1,0 +1,17 @@
+{
+  "name": "agy-memory",
+  "displayName": "Antigravity 长期记忆 (agy-memory)",
+  "version": "1.0.0",
+  "description": "面向 Antigravity 的跨会话本地长期记忆插件：基于 BGE-M3 + ChromaDB 实现冷热分层语义检索与后台异步抄写员（Scribe），并附带可自由替换的编程搭档人设规则。",
+  "author": "<your-github-username>",
+  "homepage": "https://github.com/<your-github-username>/agy-memory",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/<your-github-username>/agy-memory"
+  },
+  "suggestedPrompts": [
+    "帮我检索一下之前记住的开发偏好和环境配置",
+    "列出我当前保存的所有长期记忆",
+    "把这条经验记到长期记忆里：本项目统一使用 pnpm 管理依赖"
+  ]
+}

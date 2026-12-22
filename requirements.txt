@@ -1,0 +1,4 @@
+# Core dependencies for the local long-term memory daemon (memory_server/memory_daemon.py)
+# Note: memory_server/mcp_bridge.py and scribe/* use Python standard library only.
+chromadb>=0.5.0
+sentence-transformers>=3.0.0

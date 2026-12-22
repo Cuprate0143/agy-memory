@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "agy-memory": {
+      "command": "python",
+      "args": [
+        "./memory_server/mcp_bridge.py"
+      ],
+      "env": {
+        "USER_MEMORY_MODEL_PATH": "BAAI/bge-m3",
+        "USER_MEMORY_PORT": "18765"
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "agy-memory-scribe": {
+    "enabled": true,
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python ./scribe/hook_stop.py",
+        "timeout": 10
+      }
+    ]
+  }
+}

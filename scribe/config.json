@@ -1,0 +1,31 @@
+{
+  "enabled": true,
+  "provider": "agy-cli",
+  "memory_daemon_url": "http://127.0.0.1:18765",
+  "agy_cli": {
+    "command": "agy",
+    "model": "gemini-4-hydrogen",
+    "timeout": 120,
+    "extra_args": []
+  },
+  "openai_api": {
+    "base_url": "https://api.openai.com/v1",
+    "model": "gpt-4o-mini",
+    "key_env": "AGY_MEMORY_SCRIBE_API_KEY",
+    "env_files": [
+      ".env"
+    ],
+    "temperature": 0.1,
+    "max_tokens": 4096,
+    "reasoning_effort": "",
+    "timeout": 120
+  },
+  "trigger": {
+    "min_turns": 4,
+    "debounce_sec": 120,
+    "min_chars_per_batch": 120,
+    "max_chars_per_turn": 1200,
+    "max_batch_chars": 10000
+  },
+  "data_dir": ""
+}

@@ -1,0 +1,27 @@
+# Secrets & local environment
+.env
+*.env.local
+scribe/.env
+
+# Runtime data & local long-term memories
+scribe/data/
+memory_server/data/
+chroma_db/
+memories.jsonl
+memories.md
+*.log
+*.lock
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# Backups & OS junk
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db
