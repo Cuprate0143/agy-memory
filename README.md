@@ -42,7 +42,7 @@ flowchart LR
 **Windows (PowerShell):**
 
 ```powershell
-git clone https://github.com/<your-github-username>/agy-memory.git "$env:USERPROFILE\.gemini\config\plugins\agy-memory"
+git clone https://github.com/Cuprate0143/agy-memory.git "$env:USERPROFILE\.gemini\config\plugins\agy-memory"
 cd "$env:USERPROFILE\.gemini\config\plugins\agy-memory"
 .\install.ps1
 ```
@@ -50,7 +50,7 @@ cd "$env:USERPROFILE\.gemini\config\plugins\agy-memory"
 **macOS / Linux:**
 
 ```bash
-git clone https://github.com/<your-github-username>/agy-memory.git ~/.gemini/config/plugins/agy-memory
+git clone https://github.com/Cuprate0143/agy-memory.git ~/.gemini/config/plugins/agy-memory
 cd ~/.gemini/config/plugins/agy-memory
 chmod +x install.sh
 ./install.sh
